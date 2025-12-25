@@ -1,0 +1,21 @@
+<svg width="63" height="63" viewBox="0 0 63 63" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="31.5" cy="31.5" r="31.25" transform="matrix(1 0 0 -1 0 63)" fill="url(#paint0_radial_4101_9)" fill-opacity="0.5" stroke="white" stroke-width="0.5"/>
+<path d="M40.1967 44.6328C40.2059 44.6256 40.2172 44.6216 40.2288 44.6216C40.2404 44.6216 40.2517 44.6256 40.2609 44.6328L42.2457 46.607C42.2457 46.607 42.3158 46.607 42.3158 46.5653V20H22.0002V46.5176C21.9993 46.5269 22.0011 46.5364 22.0055 46.5447C22.0098 46.553 22.0164 46.5598 22.0246 46.5643C22.0327 46.5687 22.0419 46.5706 22.0511 46.5698C22.0602 46.5689 22.069 46.5652 22.0761 46.5593L24.6331 44.597C24.6414 44.5903 24.6517 44.5866 24.6623 44.5866C24.6729 44.5866 24.6832 44.5903 24.6915 44.597L27.336 46.5832C27.3447 46.5916 27.3561 46.5962 27.3681 46.5962C27.38 46.5962 27.3915 46.5916 27.4002 46.5832L29.7353 44.597C29.7353 44.597 29.7762 44.597 29.7995 44.597L32.4382 46.5772C32.4469 46.5856 32.4584 46.5903 32.4703 46.5903C32.4823 46.5903 32.4938 46.5856 32.5024 46.5772L34.9543 44.6328C34.964 44.624 34.9764 44.6191 34.9893 44.6191C35.0023 44.6191 35.0147 44.624 35.0244 44.6328L37.6572 46.607C37.6669 46.6158 37.6793 46.6207 37.6922 46.6207C37.7052 46.6207 37.7176 46.6158 37.7273 46.607L40.0624 44.6388" stroke="#F1A73B" stroke-linecap="round"/>
+<path d="M24.1016 32.6099H32.5081" stroke="#F1A73B" stroke-linecap="round"/>
+<path d="M24.1016 29.8076H33.9092" stroke="#F1A73B" stroke-linecap="round"/>
+<path d="M24.1016 22.8022H34.6097" stroke="#F1A73B" stroke-linecap="round"/>
+<path d="M24.1016 26.3047H32.5081" stroke="#F1A73B" stroke-linecap="round"/>
+<path d="M37.4121 32.6099H40.2143" stroke="#F1A73B" stroke-linecap="round"/>
+<path d="M24.1016 36.1123H33.9092" stroke="#F1A73B" stroke-linecap="round"/>
+<path d="M38.1133 36.1123H40.2149" stroke="#F1A73B" stroke-linecap="round"/>
+<path d="M37.4121 39.6152H40.2143" stroke="#F1A73B" stroke-linecap="round"/>
+<path d="M37.4121 29.1069H40.2143" stroke="#F1A73B" stroke-linecap="round"/>
+<path d="M38.1133 26.3047H40.2149" stroke="#F1A73B" stroke-linecap="round"/>
+<path d="M37.4121 22.8022H40.2143" stroke="#F1A73B" stroke-linecap="round"/>
+<defs>
+<radialGradient id="paint0_radial_4101_9" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(31.5 31.5) rotate(90) scale(31.5)">
+<stop stop-color="#F1A73B"/>
+<stop offset="1" stop-color="#F1A73B" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>

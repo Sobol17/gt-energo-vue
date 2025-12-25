@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+@font-face {
+  font-family: 'Benzin';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Benzin'), url('@/assets/fonts/Benzin-Regular.woff2');
+}
+
+@font-face {
+  font-family: 'Benzin';
+  font-style: normal;
+  font-weight: 500;
+  src: local('Benzin'), url('@/assets/fonts/Benzin-Medium.woff2');
+}
+
+@font-face {
+  font-family: 'Benzin';
+  font-style: normal;
+  font-weight: 600;
+  src: local('Benzin'), url('@/assets/fonts/Benzin-Semibold.woff2');
+}
+
+@font-face {
+  font-family: 'Benzin';
+  font-style: normal;
+  font-weight: 700;
+  src: local('Benzin'), url('@/assets/fonts/Benzin-Bold.woff2');
+}
+
+@font-face {
+  font-family: 'Benzin';
+  font-style: normal;
+  font-weight: 800;
+  src: local('Benzin'), url('@/assets/fonts/Benzin-ExtraBold.woff2');
+}

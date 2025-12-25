@@ -1,0 +1,10 @@
+<svg width="63" height="63" viewBox="0 0 63 63" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="31.5" cy="31.5" r="31.25" transform="matrix(1 0 0 -1 0 63)" fill="url(#paint0_radial_4101_10)" fill-opacity="0.5" stroke="white" stroke-width="0.5"/>
+<path d="M39 33.325H32.42L36.9 21H29.2L25 36.225H31.02L27.8 50L39 33.325Z" stroke="#F1A73B"/>
+<defs>
+<radialGradient id="paint0_radial_4101_10" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(31.5 31.5) rotate(90) scale(31.5)">
+<stop stop-color="#F1A73B"/>
+<stop offset="1" stop-color="#F1A73B" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>
